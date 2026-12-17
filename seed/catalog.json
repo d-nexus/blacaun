@@ -1,0 +1,32 @@
+[
+  {
+    "seedKey": "blacaun",
+    "title": "Blacaun y sus compañeros gatunos",
+    "version": "2.1 Pre-release 3",
+    "description": "Una familia de gatos bien bonitos con Blackot de Protagonista",
+    "tag": "Parte 2 · Familia de gatos",
+    "file": "files/blacaun.mcaddon",
+    "cover": "covers/blacaun.png",
+    "originalFile": "Blacaun_y_sus_companeros_gatunos_2.1_Pre-release_3 (3).mcaddon"
+  },
+  {
+    "seedKey": "galaxy-a50",
+    "title": "Samsung Galaxy A50 Addon",
+    "version": "1.0.2",
+    "description": "Ten un celular A50 funcional en Minecraft.",
+    "tag": "Tecnología · Objeto interactivo",
+    "file": "files/galaxy-a50.mcaddon",
+    "cover": "covers/galaxy-a50.png",
+    "originalFile": "Samsung_Galaxy_A50_Addon_1.0.2.mcaddon"
+  },
+  {
+    "seedKey": "blackout",
+    "title": "Blackout – Mi compañera",
+    "version": "1.3.2",
+    "description": "Una compañera de aventuras para tu mundo echo con mucho cariño para los amantes de los gatos",
+    "tag": "Compañera · Gato",
+    "file": "files/blackout.mcaddon",
+    "cover": "covers/blackout.png",
+    "originalFile": "Blackout_Mi_companera_1_3_2 (1).mcaddon"
+  }
+]
